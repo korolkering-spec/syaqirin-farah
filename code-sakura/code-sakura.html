@@ -274,5 +274,40 @@ function frame(now) {
 requestAnimationFrame(frame);
 window.seek = s => { t = s; };   // jump to a moment, e.g. seek(12)
 </script>
+<div class="our-photo">
+
+  <img src="syaqirin-farah.JPG" alt="Syaqirin dan Farah">
+
+</div>
+
+<style>
+
+.our-photo {
+
+  position: fixed;
+
+  bottom: 25px;
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  z-index: 999;
+
+}
+
+.our-photo img {
+
+  width: 120px;
+
+  border-radius: 15px;
+
+  border: 3px solid pink;
+
+  box-shadow: 0 0 15px pink;
+
+}
+
+</style>
 </body>
 </html>
