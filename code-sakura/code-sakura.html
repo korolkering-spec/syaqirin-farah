@@ -309,8 +309,8 @@ window.seek = s => { t = s; };   // jump to a moment, e.g. seek(12)
 }
 .music-player {
   position: fixed;
-  bottom: 25px;
-  left: calc(50% + 70px);
+  bottom: 65px;
+  left: calc(50% + 65px);
   z-index: 9999;
   background: transparent;
   padding: 0;
@@ -318,6 +318,14 @@ window.seek = s => { t = s; };   // jump to a moment, e.g. seek(12)
   color: white;
   font-size: 9px;
   white-space: nowrap;
+}
+
+.music-player p {
+  margin: 0;
+}
+
+.music-player audio {
+  display: none;
 }
 
 .music-player audio {
