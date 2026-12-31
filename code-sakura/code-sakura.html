@@ -307,7 +307,23 @@ window.seek = s => { t = s; };   // jump to a moment, e.g. seek(12)
   box-shadow: 0 0 15px pink;
 
 }
+.music-player {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9999;
+  background: black;
+  padding: 12px;
+  border-radius: 15px;
+  color: white;
+  text-align: center;
+  width: 90%;
+}
 
+.music-player audio {
+  width: 100%;
+}
 </style>
 <div class="music-player">
   <p>🎵 Our Love Story ❤️</p>
