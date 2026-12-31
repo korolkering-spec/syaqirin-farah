@@ -309,17 +309,20 @@ window.seek = s => { t = s; };   // jump to a moment, e.g. seek(12)
 }
 .music-player {
   position: fixed;
- top: 80px;
-bottom: auto;
+  top: 15px;
   left: 50%;
   transform: translateX(-50%);
   z-index: 9999;
   background: rgba(0,0,0,0.85);
-  padding: 12px;
+  padding: 8px;
   border-radius: 15px;
   color: white;
   text-align: center;
-  width: 90%;
+  width: 85%;
+}
+
+.music-player audio {
+  width: 100%;
 }
 
 .music-player audio {
