@@ -327,9 +327,15 @@ window.seek = s => { t = s; };   // jump to a moment, e.g. seek(12)
 </style>
 <div class="music-player">
   <p>🎵 Our Love Story ❤️</p>
-  <audio controls loop>
+ <audio id="ourSong" loop>
     <source src="perang%20telah%20usai.mp3" type="audio/mpeg">
   </audio>
 </div>
+<script>
+document.addEventListener("click", function playSong() {
+  const song = document.getElementById("ourSong");
+  song.play();
+}, { once: true });
+</script>
 </body>
 </html>
